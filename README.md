@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Yash Gandhi
-**A passionate Web Developer
+**A passionate WebDeveloper.
 
 - 🌱 **I’m currently learning:** Enter your tech here
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
